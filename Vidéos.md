@@ -18,3 +18,12 @@ Création d'une réunion depuis le site internet de Mesh :
 
 https://github.com/MissonO/TFE_videos/assets/75579209/e9b8b604-71dd-42bf-aca2-7e7de146db48
 
+# Vidéo 4
+
+Démonstration de l'accès à une réunion, du lancement du déplacement des personnages et suivit d'un personnage dans son chemin : 
+
+https://github.com/MissonO/TFE_videos/assets/75579209/30728930-bd68-49bc-bf88-469ef57e00de
+
+
+
+
